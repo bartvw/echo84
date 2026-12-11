@@ -1,0 +1,46 @@
+{
+  "name": "Echo 84",
+  "manufacturer": "uniqid",
+  "version": "1.0.0",
+  "format": "vst2",
+  "kind": "effect",
+  "uid": "HMzR",
+  "numInputs": 2,
+  "numOutputs": 2,
+  "category": "Effect",
+  "shortName": "Echo 84",
+  "knobs": [
+    {
+      "parameter": 1,
+      "label": "Time"
+    },
+    {
+      "parameter": 2,
+      "label": "Feedback"
+    },
+    {
+      "parameter": 3,
+      "label": "Send"
+    }
+  ],
+  "shiftKnobs": [
+    {
+      "parameter": 4,
+      "label": "Low Damp"
+    },
+    {
+      "parameter": 5,
+      "label": "Hi Damp"
+    },
+    {
+      "parameter": 6,
+      "label": "Mode"
+    }
+  ],
+  "file32": "VST/echo-84-arm32.so",
+  "file64": "VST/echo-84-arm64.so",
+  "description": "Echo 84: a tempo-synced echo effect with damped repeats and a ping-pong mode.",
+  "author": "uniqid",
+  "url": "",
+  "license": "MIT"
+}

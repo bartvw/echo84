@@ -1,0 +1,52 @@
+{
+  "kit": "mpc-red",
+  "pages": [
+    {
+      "name": "MAIN",
+      "controls": [
+        {
+          "param": "Time",
+          "widget": "knob",
+          "overlay": "menu"
+        },
+        {
+          "param": "Feedback",
+          "widget": "knob"
+        },
+        {
+          "param": "Send",
+          "widget": "knob"
+        },
+        {
+          "param": "Level",
+          "widget": "fader"
+        }
+      ]
+    },
+    {
+      "name": "TONE",
+      "controls": [
+        {
+          "param": "Low Damp",
+          "widget": "knob",
+          "overlay": "menu"
+        },
+        {
+          "param": "High Damp",
+          "widget": "knob",
+          "overlay": "menu"
+        },
+        {
+          "param": "Mode",
+          "widget": "switch"
+        }
+      ]
+    }
+  ],
+  "style": {
+    "background": "ff1e1d1e",
+    "accent": "ffd31145",
+    "text": "ffffffff",
+    "muted": "ff6a6a6c"
+  }
+}
